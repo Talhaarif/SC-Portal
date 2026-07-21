@@ -1,0 +1,313 @@
+.scp-auth-form {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #f1f0f0;
+    border-radius: 24px;
+    background: white;
+    text-align: center;
+    box-shadow: 0px 3px 4px #babbbd5e;
+}
+.scp-auth-form h2 {
+    margin-bottom: 20px;
+    font-family: 'Inter';
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 48px;
+    color: black;
+}
+form#scp-login-form {
+    width: 80%;
+    margin: auto;
+}
+.scp-auth-form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 3px;
+    font-size: 14px;
+    color: black;
+    font-weight: 600;
+    font-family: monospace;
+}
+.scp-auth-form input[type="text"],
+.scp-auth-form input[type="email"],
+.scp-auth-form input[type="password"] {
+       width: 100%;
+		padding: 14px 5px;
+		margin-bottom: 15px;
+		border: 1px solid #f2f2f2;
+		border-radius: 12px;
+		height: 24px;
+		color: gray;
+}
+.scp-auth-form button {
+    padding: 14px 32px;
+    background-color: #2a00ffd6;
+    color: #fff;
+    border-radius: 40px;
+    cursor: pointer;
+    border: 1px solid #2a00ffd6;
+    font-size: 18px;
+    font-family: monospace;
+    font-weight: 600;
+}
+
+.scp-auth-form button:hover{
+	border: 1px solid #2a00ffd6;
+	 background-color: white;
+	color: #2a00ffd6;
+}
+.scp-auth-form .scp-error {
+    color: red;
+}
+.scp-auth-form .scp-success {
+    color: green;
+}
+p.btm-text {
+    font-family: 'Inter';
+    font-weight: 400;
+    color: black;
+    font-size: 14px;
+}
+p.btm-text a{
+	font-weight: 600;
+	font-family: 'Inter';
+	color: black
+}
+form#scp-register-form {
+    width: 80%;
+    margin: auto;
+}
+#uploadContainer {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+	margin-top: 0px !important;
+}
+
+#dropZone {
+    border: 2px dashed #2a00ffd6;
+    padding: 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 20px;
+	font-size: 12px;
+	display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#dropZone.dragover {
+    background-color: #2a00ffd6;
+}
+
+#fileInput {
+    display: none;
+}
+
+.fileUploadContainer {
+    margin-bottom: 20px;
+    position: relative;
+    text-align: left;
+}
+
+.fileName {
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.cancelButton {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.progressContainer {
+    width: 100%;
+    background-color: #e0e0e0;
+    border-radius: 25px;
+    height: 25px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.progressBar {
+    height: 100%;
+    background-color: #007bff;
+    width: 0;
+    transition: width 0.2s ease;
+}
+
+.progressText {
+    margin-top: 5px;
+    text-align: right;
+}
+
+/* Modal styles */
+#cancelModal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+}
+
+#cancelModalContent {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+    max-width: 300px;
+    margin: auto;
+}
+
+#cancelModalContent button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#confirmCancel {
+    background-color: #ff4d4d;
+    color: white;
+}
+
+#dismissCancel {
+    background-color: #ccc;
+    color: black;
+}
+
+
+.logout-button {
+     padding: 14px 32px;
+    background-color: #2a00ffd6;
+    color: #fff;
+    border-radius: 40px;
+    cursor: pointer;
+    border: 1px solid #2a00ffd6;
+    font-size: 18px;
+    font-family: monospace;
+    font-weight: 600;
+	text-decoration: none;
+	margin-top: 15px;
+}
+
+.logout-button:hover {
+    background-color: white;
+	color: #2a00ffd6;
+		 border: 1px solid #2a00ffd6;
+}
+p.alignn {
+    display: block;
+    margin-bottom: 20px;
+	text-align: right;
+}
+a.view-blk {
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Inter';
+    text-decoration: none;
+    cursor: pointer;
+}
+p.rit-algn {
+    text-align: right;
+    margin: 0px;
+}
+h1.upld-head {
+    font-size: 30px;
+    font-family: 'Inter';
+    font-weight: 700;
+    line-height: 38px;
+    color: black;
+}
+h2.usr-fils{
+	    font-size: 30px;
+    font-family: 'Inter';
+    font-weight: 700;
+    line-height: 38px;
+    color: black;
+}
+div#fileUploads {
+    max-width: 1000px;
+    width: 100%;
+}
+.spc-wd{
+	max-width: 1000px !important;
+}
+#fileTable_wrapper label{
+	  display: block;
+    text-align: left;
+    margin-bottom: 3px;
+    font-size: 14px;
+    color: black;
+    font-weight: 600;
+    font-family: monospace;
+}
+#fileTable_filter{
+	margin-top: -5px;
+}
+#fileTable_filter input[type="search"]{
+	padding: 10px 20px;
+    border-radius: 12px;
+    border: 1px solid #dfdddd; 
+}
+#fileTable_length select{
+	padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #dfdddd;
+}
+td.sorting_1 {
+    font-size: 14px;
+    font-family: 'Inter';
+    font-weight: 500;
+    text-transform: capitalize;
+}
+a.mgr-btns {
+    background: linear-gradient(to bottom, white 0%, #dcdcdc 100%);
+    color: #333 !important;
+    border: 1px solid #eeeef4;
+    padding: 6px 10px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+.cntr-mgr{
+	text-align: center;
+}
+#fileTable_info{
+	  font-size: 14px;
+    font-family: 'Inter';
+    font-weight: 500;
+    text-transform: capitalize;
+}
+a.paginate_button{
+	 font-size: 12px;
+    font-family: 'Inter';
+    font-weight: 400;
+    text-transform: uppercase;
+	text-decoration: underline;
+}
